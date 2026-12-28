@@ -67,7 +67,7 @@
     "@cloudflare/workers-oauth-provider": "1.4.2",
     "@hono/zod-openapi": "1.6.4",
     "@modelcontextprotocol/sdk": "1.32.2",
-    "hono": "4.13.13",
+    "hono": "5.0.4",
     "isbot": "5.2.6",
     "ua-parser-js": "2.0.11",
     "ulid": "3.0.2",
